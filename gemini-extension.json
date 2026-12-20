@@ -1,0 +1,11 @@
+{
+  "name": "ishalal",
+  "version": "1.0.0",
+  "description": "Halal checks for food products, ingredients, E-numbers and UK restaurants, by school of thought.",
+  "mcpServers": {
+    "ishalal": {
+      "httpUrl": "https://api.is-halal.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.is-halal/mcp",
+  "title": "IsHalal",
+  "description": "Halal checks for food products, ingredients, E-numbers and UK restaurants, by school of thought.",
+  "version": "1.0.0",
+  "websiteUrl": "https://is-halal.com/",
+  "repository": {
+    "url": "https://github.com/thecyberspark/ishalal-mcp",
+    "source": "github"
+  },
+  "icons": [
+    { "src": "https://is-halal.com/brand/logo-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
+    { "src": "https://is-halal.com/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.is-halal.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+# IsHalal
+
+The IsHalal MCP server (`ishalal`) is connected. Its own instructions, as the server sends them:
+
+IsHalal answers whether food, drink and cosmetic products are halal, explains ingredients and E-numbers, finds halal restaurants and shops in the UK, compares what the schools of thought say, and gives today's zakat nisab. Use check_product for a barcode, search_products for a name or brand, check_ingredients for a pasted ingredient list, explain_ingredient for one ingredient or E-number, find_halal_places for a UK town or postcode, compare_schools for where the schools differ, and get_zakat_nisab for the nisab. Answers follow a school of thought (Hanafi unless the user chooses another); ask which one when it changes the answer. Say the verdict in IsHalal's words and link the page for the full answer. IsHalal gives information to help people choose, not a fatwa: for a personal ruling, the user should ask a scholar they trust. Never guess a verdict for a product IsHalal doesn't have. Nothing can be bought here, and no tool changes or deletes anything.
